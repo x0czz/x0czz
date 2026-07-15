@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hola 👋, soy Nicolás.
 
-<!--
-**x0czz/x0czz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante de socio en la UChile; tengo particular interes por la metodología.
 
-Here are some ideas to get you started:
+## Sobre mí
+- Ubicación: RM, La Reina, Chile 🇨🇱
+- Lenguajes: R, Python (más o menos)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Actualmente aprendiendo
+- Python, Estratificación, Teoría, Estadistica ouyea
+
+## Contáctame
+- Email: nicolas.outerbridge@ug.uchile.cl
+- [LinkedIn](https://www.linkedin.com/in/nicol%C3%A1s-eduardo-outerbridge-17a382343)
+
+---
+
+Gracias por leer!!
