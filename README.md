@@ -1,13 +1,13 @@
-# Hola 👋, soy Nicolás.
+# Hola, soy Nico
 
-Soy estudiante de socio en la UChile; tengo particular interes por la metodología.
+Estudio sociología en la UChile; tengo particular interés por la metodología.
 
 ## Sobre mí
 - Ubicación: RM, La Reina, Chile 🇨🇱
 - Lenguajes: R, Python (más o menos)
 
 ##  Actualmente aprendiendo
-- Python, Estratificación, Teoría, Estadistica ouyea
+- Python, Estratificación, Teoría, Estadística ouyeah
 
 ## Contáctame
 - Email: nicolas.outerbridge@ug.uchile.cl
